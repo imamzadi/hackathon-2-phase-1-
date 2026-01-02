@@ -1,0 +1,5 @@
+[project]
+name = "memory-todo"
+version = "0.1.0"
+description = "A simple in-memory to-do list CLI application."
+requires-python = ">=3.13"
